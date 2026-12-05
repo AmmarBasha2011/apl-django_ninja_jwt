@@ -1,0 +1,20 @@
+{
+  "name": "django_ninja_jwt",
+  "package": "django-ninja-jwt",
+  "version": "1.0.0",
+  "title": "مكتبة django_ninja_jwt — مكتبة ninja_jwt للغة APL للغة APL",
+  "description": "مكتبة ninja_jwt للغة APL. كلمات عربية للغة APL تلف حزمة ninja_jwt.",
+  "entry": "django_ninja_jwt_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "django-ninja-jwt"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "django_ninja_jwt"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-django_ninja_jwt"
+}
