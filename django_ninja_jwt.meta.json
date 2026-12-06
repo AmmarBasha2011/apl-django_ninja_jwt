@@ -1,0 +1,42 @@
+{
+ "lib": "django_ninja_jwt",
+ "top": "ninja_jwt",
+ "roots": [
+  "ninja_jwt"
+ ],
+ "title": "مكتبة django_ninja_jwt — مكتبة ninja_jwt للغة APL للغة APL",
+ "funcs": 3,
+ "consts": 0,
+ "mods": [
+  "ninja_jwt",
+  "ninja_jwt.compat",
+  "ninja_jwt.token_blacklist.apps",
+  "ninja_jwt.token_blacklist.migrations.0002_outstandingtoken_jti_hex",
+  "ninja_jwt.token_blacklist.migrations.0003_auto_20171017_2007",
+  "ninja_jwt.token_blacklist.migrations.0004_auto_20171017_2013",
+  "ninja_jwt.token_blacklist.migrations.0005_remove_outstandingtoken_jti",
+  "ninja_jwt.token_blacklist.migrations.0006_auto_20171017_2113",
+  "ninja_jwt.token_blacklist.migrations.0008_migrate_to_bigautofield",
+  "ninja_jwt.token_blacklist.migrations.0010_fix_migrate_to_bigautofield",
+  "ninja_jwt.token_blacklist.migrations.0011_linearizes_history"
+ ],
+ "dropped_syntax": [
+  "ninja_jwt.token_blacklist.migrations.0002_outstandingtoken_jti_hex.Migration",
+  "ninja_jwt.token_blacklist.migrations.0003_auto_20171017_2007.reverse_populate_jti_hex",
+  "ninja_jwt.token_blacklist.migrations.0003_auto_20171017_2007.populate_jti_hex",
+  "ninja_jwt.token_blacklist.migrations.0003_auto_20171017_2007.Migration",
+  "ninja_jwt.token_blacklist.migrations.0004_auto_20171017_2013.Migration",
+  "ninja_jwt.token_blacklist.migrations.0005_remove_outstandingtoken_jti.Migration",
+  "ninja_jwt.token_blacklist.migrations.0006_auto_20171017_2113.Migration",
+  "ninja_jwt.token_blacklist.migrations.0008_migrate_to_bigautofield.Migration",
+  "ninja_jwt.token_blacklist.migrations.0010_fix_migrate_to_bigautofield.Migration",
+  "ninja_jwt.token_blacklist.migrations.0011_linearizes_history.Migration"
+ ],
+ "dropped_unresolved": [],
+ "func_items": {
+  "نينجا_توكين_بلاكليست_ابس_توكين_بلاكليست_إعداد": "ninja_jwt.token_blacklist.apps.TokenBlacklistConfig",
+  "نينجا_كومبات_ريموفيد_ين_دجانجو_20_وارنينج": "ninja_jwt.compat.RemovedInDjango20Warning",
+  "نينجا_كومبات_كالابل_منطقي": "ninja_jwt.compat.CallableBool"
+ },
+ "const_items": {}
+}
