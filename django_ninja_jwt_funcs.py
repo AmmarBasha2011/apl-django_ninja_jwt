@@ -1,6 +1,6 @@
 """مولّد تلقائياً — مكتبة django_ninja_jwt لـ APL.
 
-مكتبة ninja_jwt للغة APL.
+مكتبة django_ninja_jwt — مكتبة ninja_jwt للغة APL للغة APL.
 
 كل الأسماء وُلّدت آلياً من معرّفات الحزمة الحقيقية ninja_jwt، وتُرجم كل اسم إلى مسار
 Python كامل. كل عنصر يشير إلى كائن Python حقيقي في الحزمة.
@@ -9,19 +9,9 @@ Python كامل. كل عنصر يشير إلى كائن Python حقيقي في �
 import re
 
 DJANGO_NINJA_JWT_FUNCS = {
-    "نينجا_جوت_توكين_بلاكليست_ابس_توكين_بلاكليست_إعداد": "ninja_jwt.token_blacklist.apps.TokenBlacklistConfig",
-    "نينجا_جوت_توكين_بلاكليست_ميجراتيونس_0002_اوتستاندينجتوكين_جتي_هيكس_ميجراتيون": "ninja_jwt.token_blacklist.migrations.0002_outstandingtoken_jti_hex.Migration",
-    "نينجا_جوت_توكين_بلاكليست_ميجراتيونس_0003_اوتو_20171017_2007_اعكس_بوبولات_جتي_هيكس": "ninja_jwt.token_blacklist.migrations.0003_auto_20171017_2007.reverse_populate_jti_hex",
-    "نينجا_جوت_توكين_بلاكليست_ميجراتيونس_0003_اوتو_20171017_2007_بوبولات_جتي_هيكس": "ninja_jwt.token_blacklist.migrations.0003_auto_20171017_2007.populate_jti_hex",
-    "نينجا_جوت_توكين_بلاكليست_ميجراتيونس_0003_اوتو_20171017_2007_ميجراتيون": "ninja_jwt.token_blacklist.migrations.0003_auto_20171017_2007.Migration",
-    "نينجا_جوت_توكين_بلاكليست_ميجراتيونس_0004_اوتو_20171017_2013_ميجراتيون": "ninja_jwt.token_blacklist.migrations.0004_auto_20171017_2013.Migration",
-    "نينجا_جوت_توكين_بلاكليست_ميجراتيونس_0005_احذف_اوتستاندينجتوكين_جتي_ميجراتيون": "ninja_jwt.token_blacklist.migrations.0005_remove_outstandingtoken_jti.Migration",
-    "نينجا_جوت_توكين_بلاكليست_ميجراتيونس_0006_اوتو_20171017_2113_ميجراتيون": "ninja_jwt.token_blacklist.migrations.0006_auto_20171017_2113.Migration",
-    "نينجا_جوت_توكين_بلاكليست_ميجراتيونس_0008_ميجرات_إلى_بيجاوتوفيلد_ميجراتيون": "ninja_jwt.token_blacklist.migrations.0008_migrate_to_bigautofield.Migration",
-    "نينجا_جوت_توكين_بلاكليست_ميجراتيونس_0010_فيكس_ميجرات_إلى_بيجاوتوفيلد_ميجراتيون": "ninja_jwt.token_blacklist.migrations.0010_fix_migrate_to_bigautofield.Migration",
-    "نينجا_جوت_توكين_بلاكليست_ميجراتيونس_0011_لينيريزيس_هيستوري_ميجراتيون": "ninja_jwt.token_blacklist.migrations.0011_linearizes_history.Migration",
-    "نينجا_جوت_كومبات_ريموفيد_ين_دجانجو_20_وارنينج": "ninja_jwt.compat.RemovedInDjango20Warning",
-    "نينجا_جوت_كومبات_كالابل_منطقي": "ninja_jwt.compat.CallableBool",
+    "نينجا_توكين_بلاكليست_ابس_توكين_بلاكليست_إعداد": "ninja_jwt.token_blacklist.apps.TokenBlacklistConfig",
+    "نينجا_كومبات_ريموفيد_ين_دجانجو_20_وارنينج": "ninja_jwt.compat.RemovedInDjango20Warning",
+    "نينجا_كومبات_كالابل_منطقي": "ninja_jwt.compat.CallableBool",
 }
 
 DJANGO_NINJA_JWT_CONSTS = {
@@ -32,7 +22,7 @@ IMPORT_CHECK = r"(?<![\w.])(?:ninja_jwt)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
 DJANGO_NINJA_JWT_HELP = [
-    "# django_ninja_jwt - مكتبة ninja_jwt للغة APL",
+    "# django_ninja_jwt - مكتبة django_ninja_jwt — مكتبة ninja_jwt للغة APL للغة APL",
 ]
 
 _DJANGO_NINJA_JWT_TOKEN = re.compile(
