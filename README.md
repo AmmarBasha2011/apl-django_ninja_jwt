@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة django_ninja_jwt للغة APL
 
 مكتبة ninja_jwt للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ninja_jwt`.
